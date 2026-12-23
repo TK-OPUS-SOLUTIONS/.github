@@ -1,6 +1,7 @@
 name: Research
 description: The result is an answer, written down
 type: Research
+projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
   - type: textarea
     id: question

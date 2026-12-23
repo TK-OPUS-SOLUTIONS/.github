@@ -1,6 +1,7 @@
 name: Documentation
 description: Only documents change
 type: Documentation
+projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
   - type: textarea
     id: what
