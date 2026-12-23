@@ -1,0 +1,48 @@
+name: Bug
+description: Our own code does something wrong
+type: Bug
+body:
+  - type: textarea
+    id: what-happens
+    attributes:
+      label: What happens
+      description: What goes wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1. 
+        2. 
+        3. 
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where
+      description: Where did you see it?
+      options:
+        - Production
+        - staging
+        - test
+        - dev
+        - My own machine
+    validations:
+      required: true
+  - type: textarea
+    id: impact
+    attributes:
+      label: Who is affected and how badly
+      description: The lead uses this to set the priority.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshot or error text
+      description: Optional. Drag an image here or paste the error.
+    validations:
+      required: false

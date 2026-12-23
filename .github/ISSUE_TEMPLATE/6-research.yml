@@ -1,0 +1,30 @@
+name: Research
+description: The result is an answer, written down
+type: Research
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Which decision the answer feeds
+    validations:
+      required: true
+  - type: input
+    id: time-limit
+    attributes:
+      label: Time limit
+      description: How long before we stop and decide with what we know.
+    validations:
+      required: true
+  - type: textarea
+    id: answer
+    attributes:
+      label: The answer
+      description: Fill this in when closing the issue.
+    validations:
+      required: false

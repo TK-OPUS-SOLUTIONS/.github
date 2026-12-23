@@ -1,0 +1,16 @@
+name: Maintenance
+description: Our code is right and something around it needs upkeep
+type: Maintenance
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs doing, and why now
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: What could break, and how will we know it worked
+    validations:
+      required: true

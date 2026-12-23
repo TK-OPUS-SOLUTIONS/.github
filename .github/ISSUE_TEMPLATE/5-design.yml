@@ -1,0 +1,25 @@
+name: Design
+description: The result is a design, handed over as a link
+type: Design
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs designing, and for which feature
+      description: Link the feature issue this belongs to.
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: Constraints
+      description: Screen sizes, existing patterns to follow, deadline.
+    validations:
+      required: false
+  - type: input
+    id: handover
+    attributes:
+      label: Handover
+      description: The link to the finished design. Fill this in when closing the issue.
+    validations:
+      required: false

@@ -1,0 +1,34 @@
+name: Feature
+description: Users or the team can do something new
+type: Feature
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What and why
+      description: What can someone do once this is built, and why do they need it?
+    validations:
+      required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: The conditions that must be true, as a checklist. The requester checks these on the test site before the release is approved.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: input
+    id: design
+    attributes:
+      label: Design
+      description: A link to the design, or "No design needed".
+    validations:
+      required: true
+  - type: input
+    id: requested-by
+    attributes:
+      label: Requested by
+      description: The person or the ticket this comes from.
+    validations:
+      required: false

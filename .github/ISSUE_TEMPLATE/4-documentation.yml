@@ -1,0 +1,16 @@
+name: Documentation
+description: Only documents change
+type: Documentation
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: Which document, and what is missing or wrong
+    validations:
+      required: true
+  - type: input
+    id: reader
+    attributes:
+      label: Who reads it
+    validations:
+      required: true
