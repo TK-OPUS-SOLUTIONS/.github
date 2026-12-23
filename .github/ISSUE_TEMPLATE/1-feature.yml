@@ -1,6 +1,7 @@
 name: Feature
 description: Users or the team can do something new
 type: Feature
+projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
   - type: textarea
     id: what

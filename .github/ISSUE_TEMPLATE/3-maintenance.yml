@@ -1,6 +1,7 @@
 name: Maintenance
 description: Our code is right and something around it needs upkeep
 type: Maintenance
+projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
   - type: textarea
     id: what

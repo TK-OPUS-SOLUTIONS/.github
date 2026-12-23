@@ -1,6 +1,7 @@
 name: Design
 description: The result is a design, handed over as a link
 type: Design
+projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
   - type: textarea
     id: what
