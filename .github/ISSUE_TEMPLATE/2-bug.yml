@@ -3,23 +3,6 @@ description: Our own code does something wrong
 type: Bug
 projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
-  - type: textarea
-    id: what-happens
-    attributes:
-      label: What happens
-      description: What goes wrong, and what did you expect instead?
-    validations:
-      required: true
-  - type: textarea
-    id: steps
-    attributes:
-      label: Steps to reproduce
-      value: |
-        1. 
-        2. 
-        3. 
-    validations:
-      required: true
   - type: dropdown
     id: where
     attributes:
@@ -34,16 +17,52 @@ body:
     validations:
       required: true
   - type: textarea
-    id: impact
+    id: what-happens
     attributes:
-      label: Who is affected and how badly
-      description: The lead uses this to set the priority.
+      label: What happens
+      description: What goes wrong, and what did you expect instead?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Everything this touches. Fill in the lines that apply and delete the rest. Under "Severity", say how badly it hurts the people affected, for example blocked, slowed down, or only a blemish.
+      value: |
+        Users: 
+        Products: 
+        Code: 
+        Severity: 
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      value: |
+        1. 
+        2. 
+        3. 
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Screenshot or error text
-      description: Optional. Drag an image here or paste the error.
+      label: Error message and screenshots
+      description: Paste the error text or drag an image here.
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the developer
+      description: Anything technical worth knowing before starting, such as a suspected cause, a hint where to look, or a related issue.
+    validations:
+      required: false
+  - type: input
+    id: requested-by
+    attributes:
+      label: Requested by
+      description: Only if a member of the business team reported this. Give their name and their team.
     validations:
       required: false
