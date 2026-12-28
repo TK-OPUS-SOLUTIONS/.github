@@ -4,15 +4,20 @@ type: Research
 projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
   - type: textarea
-    id: question
+    id: what
     attributes:
-      label: The question
+      label: What and why
+      description: What do we need to find out, and which decision depends on the answer?
     validations:
       required: true
   - type: textarea
-    id: decision
+    id: scope
     attributes:
-      label: Which decision the answer feeds
+      label: Scope
+      description: The options to compare, and what is left out on purpose.
+      value: |
+        Options to look at: 
+        Not included: 
     validations:
       required: true
   - type: input
@@ -23,9 +28,16 @@ body:
     validations:
       required: true
   - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the developer
+      description: Where to start, or who to ask.
+    validations:
+      required: false
+  - type: textarea
     id: answer
     attributes:
       label: The answer
-      description: Fill this in when closing the issue.
+      description: Fill this in when closing the issue. Say what we found and what we recommend.
     validations:
       required: false
