@@ -1,7 +1,6 @@
 name: Bug
 description: Our own code does something wrong
 type: Bug
-projects: ["TK-OPUS-SOLUTIONS/9"]
 body:
   - type: dropdown
     id: where
