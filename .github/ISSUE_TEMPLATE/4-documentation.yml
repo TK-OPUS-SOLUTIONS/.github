@@ -6,12 +6,21 @@ body:
   - type: textarea
     id: what
     attributes:
-      label: Which document, and what is missing or wrong
+      label: What and why
+      description: Which document, and what is missing, wrong or out of date?
     validations:
       required: true
-  - type: input
-    id: reader
+  - type: textarea
+    id: readers
     attributes:
-      label: Who reads it
+      label: Readers
+      description: Who reads it, and what do they need to be able to do after reading?
     validations:
       required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the developer
+      description: Where the facts can be found, or who knows them.
+    validations:
+      required: false
