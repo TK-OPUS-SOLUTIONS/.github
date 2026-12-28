@@ -22,11 +22,11 @@ body:
         Not included: 
     validations:
       required: true
-  - type: input
+  - type: textarea
     id: design
     attributes:
       label: Design files
-      description: Links to the design files, or "No design needed".
+      description: Links to the design files, with a note on each if needed, or "No design needed".
     validations:
       required: true
   - type: textarea
