@@ -11,25 +11,44 @@ body:
     validations:
       required: true
   - type: textarea
-    id: done-when
+    id: scope
     attributes:
-      label: Done when
-      description: The conditions that must be true, as a checklist. The requester checks these on the test site before the release is approved.
+      label: Scope
+      description: Everything this touches. Fill in the lines that apply and delete the rest. Under "Not included", say what is left out on purpose.
       value: |
-        - [ ] 
+        Users: 
+        Products: 
+        Code: 
+        Not included: 
     validations:
       required: true
   - type: input
     id: design
     attributes:
-      label: Design
-      description: A link to the design, or "No design needed".
+      label: Design files
+      description: Links to the design files, or "No design needed".
     validations:
       required: true
+  - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: The checks that must pass before this counts as finished, one line each. They are checked on the test site before the release is approved.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the developer
+      description: Anything technical worth knowing before starting, such as a hint where to look, a trap, or a related issue.
+    validations:
+      required: false
   - type: input
     id: requested-by
     attributes:
       label: Requested by
-      description: The person or the ticket this comes from.
+      description: Only if a member of the business team asked for this. Give their name and their team.
     validations:
       required: false
