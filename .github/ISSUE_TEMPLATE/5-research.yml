@@ -34,6 +34,13 @@ body:
       description: Where to start, or who to ask.
     validations:
       required: false
+  - type: input
+    id: requested-by
+    attributes:
+      label: Requested by
+      description: Only if a member of the business team asked for this. Give their name and their team.
+    validations:
+      required: false
   - type: textarea
     id: answer
     attributes:
